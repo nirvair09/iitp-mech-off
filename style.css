@@ -1,0 +1,525 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* background-color: rgba(11, 137, 239, 0.745); */
+    /* background-color: #f5f4f4; */
+}
+
+/* ABOVE THE NAVBAR START */
+.above {
+    display: flex;
+    margin: 1% 7%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.above-img img {
+    max-width: 90px;
+    height: auto;
+}
+
+.above-text {
+    padding: 0.5rem 3rem;
+    text-transform: uppercase;
+    color: rgb(39, 66, 107);
+    text-align: center;
+}
+
+.above-img-2 img {
+    width: 200px;
+}
+
+.above-text h3 {
+    font-size: 2.4rem;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+}
+
+.above-text p {
+    font-family: roboto;
+    text-align: center;
+}
+
+/* Media Queries for responsiveness */
+@media (max-width: 768px) {
+    .above {
+        margin: 2% 5%;
+    }
+
+    .above-text {
+        padding: 0.5rem 1rem;
+    }
+
+    .above-text h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .above-text h3 {
+        font-size: 1.6rem;
+    }
+
+    .above-text p {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* ABOVE THE NAVBAR END */
+
+
+/* NAVBAR START */
+
+.nav {
+    margin: auto 2%;
+    /* background-color: rgb(255, 255, 255); */
+    border-radius: 15px;
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
+
+.nav-item .nav-link {
+    color: black;
+}
+
+.mega-dropdown .dropdown-menu {
+    width: max-content;
+    padding: 20px;
+    background-color: #fff;
+    border: none;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mega-dropdown-menu .row {
+    margin: 0;
+}
+
+.padding-class {
+    padding: 20px 15px;
+}
+
+.row .first-nav-1,
+.first-nav-2,
+.first-nav-3 {
+    margin: 0 1.5rem;
+}
+
+.first-nav-1 h6,
+.first-nav-2 h6 {
+    width: max-content;
+}
+
+.student .dropdown-header {
+    width: max-content;
+}
+
+.mega-dropdown-menu .dropdown-header {
+    font-size: 1rem;
+    color: #fff;
+    background: #D1A640;
+    /* background: #71482a; */
+    padding-left: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #000;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus {
+    color: #0056b3;
+}
+
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item {
+    color: #000;
+}
+
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item:hover,
+.navbar-light .navbar-nav .dropdown-menu .dropdown-item:focus {
+    color: red;
+    background-color: #fff;
+}
+
+.navbar-nav>li>.dropdown-menu {
+    margin-top: 0;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: none;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.dropdown-menu.show {
+    display: block;
+    opacity: 1;
+}
+
+@media (min-width: 992px) {
+  .navbar-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;   /* CRITICAL */
+    justify-content: space-evenly;  /* Distribute items evenly */
+    align-items: center;
+    white-space: nowrap;
+    width: 100%;                    /* Take full width of container */
+  }
+
+  .nav-item {
+    flex: 0 0 auto;                 /* PREVENT SHRINK */
+  }
+}
+
+/* TIGHT DESKTOP VIEW: Ensure all items fit near the breakpoint */
+@media (min-width: 992px) and (max-width: 1200px) {
+  .nav {
+    margin: auto 1% !important;
+  }
+  .nav-item {
+    padding: 0 5px !important;
+  }
+  .nav-link {
+    font-size: 12.5px !important;
+  }
+}
+
+@media (max-width: 768px) {
+    .mega-dropdown .dropdown-menu {
+        width: 100vw;
+        padding: 10px;
+    }
+
+	
+
+    .padding-class {
+        padding: 10px;
+    }
+
+    .mega-dropdown-menu .row {
+        flex-direction: column;
+    }
+
+    .mega-dropdown-menu .col-md-3 {
+        width: 100%;
+    }
+
+    .mega-dropdown-menu .dropdown-header {
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .mega-dropdown .dropdown-menu {
+        padding: 5px;
+    }
+
+    .padding-class {
+        padding: 5px;
+    }
+
+    .mega-dropdown-menu .dropdown-header {
+        font-size: 1rem;
+    }
+}
+
+/* NAVBAR END */
+
+.nav-item {
+  padding: 0 12px;
+}
+
+.nav-link {
+  font-size: 14.5px;
+  white-space: nowrap;
+}
+
+
+/* CAROUSEL START  */
+
+.carousel-item>img {
+    height: auto;
+    width: 100%;
+    object-fit: contain;
+    max-height: 70vh;
+    /* background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box; */
+}
+
+/* CAROUSEL END */
+
+
+/* HEAD OF THE DEPARTMENT START */
+
+/* CSS CODE FOR THE HEAD OF THE DEPARTMENT */ 
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.department {
+    /* border: 1px solid black; */
+    padding: 1rem;
+    box-sizing: border-box;
+    width: 48%;
+    /* margin-bottom: 1rem; */
+}
+
+.department-name {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.department-img img {
+    max-width: 200px;
+    height: auto;
+    padding: 5px;
+    border: 1px solid rgb(198, 192, 192);
+}
+
+.department-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.prof-info {
+    padding: 1rem;
+}
+
+.prof-info h3 {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 600;
+    margin: 0;
+}
+
+.prof-info p {
+    margin: 0.5rem 0;
+}
+
+.prof-info a {
+    color: black;
+    text-decoration: none;
+}
+
+.prof-info a:hover {
+    color: rgb(250, 35, 35);
+}
+
+
+.fa-solid {
+    margin-right: 0.5rem;
+}
+
+/* Media Queries */
+@media (max-width: 1400px){
+    .department-info{
+        flex-direction: column;
+        align-items: center;
+    }
+    .prof-info{
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .head {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .department {
+        width: 90%;
+		align-items: center;
+    }
+
+    .department-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .prof-info {
+        padding: 1rem 0;
+        text-align: center;
+    }
+
+    .department-img img {
+        max-width: 100px;
+		align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .department {
+        width: 100%;
+    }
+
+    .department-img img {
+        max-width: 80px;
+    }
+
+    .prof-info h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* HEAD OF THE DEPARTMENT END */
+
+
+/* ABOUT THE MECHANICAL DEPARTMENT START  */
+
+
+.about-mech {
+    margin: 3% 9%;
+}
+
+.mech-head h3 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* font-family: 'Courier New', Courier, monospace; */
+    margin: 0 0 2rem 0;
+    font-size: 2.5rem;
+}
+
+.mech-para>p {
+    font-size: 18px;
+}
+
+.about-mech .btn {
+    background-color: #D1A640;
+    border: #D1A640;
+}
+
+.about-mech .btn:hover {
+    background-color: #fff;
+    color: #ffb300;
+    border: 1px solid #eeac13;
+}
+
+/* ABOUT THE MECHANICAL DEPARTMENT END */
+
+
+/* FOOTER SECTION START */
+
+footer {
+    background-color: #e1e0e0;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-top a:hover {
+    color: #ff0000;
+}
+
+footer .footer-top .social-media .social-icon .fa-brands:hover {
+    color: red;
+    transform: scale(1.5);
+    margin: auto 10px;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.footer-text {
+    text-align: center;
+    font-size: 17px;
+}
+
+.footer-text a {
+    text-decoration: none;
+    color: #000;
+    margin: 5px;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.social-icon {
+    margin-left: 5px;
+}
+
+.social-icon .fa-brands {
+    font-size: 25px;
+    color: #000;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+}
+
+.developed-by {
+    margin-left: auto;
+}
+.developed-by a{
+    text-decoration: none;
+    color: black;
+}
+
+@media (max-width: 600px) {
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-text {
+        font-size: 14px;
+        margin: 3% 7%;
+    }
+
+    .social-media {
+        flex-direction: column;
+    }
+
+    .social-icon {
+        margin: 5px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .developed-by {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
+
+/* FOOTER SECTION END */
